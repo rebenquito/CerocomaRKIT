@@ -21,8 +21,6 @@ targets: [
 ```
 
 En Xcode: **File → Add Package Dependencies…** y pega `https://github.com/rebenquito/CerocomaRKIT.git`.
-El repositorio es privado, así que la cuenta de GitHub tiene que estar añadida en Xcode (Settings → Accounts)
-o en git en la máquina que compile (también en CI y en Docker).
 
 ## Uso
 
