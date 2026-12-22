@@ -82,3 +82,13 @@ CEROCOMA_EN_VIVO=1 swift test   # contra la API real
 ## Datos
 
 Los datos son de [api.cerocoma.net](https://api.cerocoma.net), bajo licencia CC BY 4.0: cita la fuente al mostrarlos.
+
+## Agradecimientos
+
+Gracias a [Cerocoma](https://api.cerocoma.net) y al equipo de Fichiando por reunir, ordenar y ofrecer gratis
+estos datos a través de [api.cerocoma.net](https://api.cerocoma.net). Sin su trabajo este paquete no existiría.
+
+## Licencia
+
+El código de este paquete se publica bajo licencia [MIT](LICENSE). Los datos no: son de la API y mantienen
+su propia licencia (CC BY 4.0).
